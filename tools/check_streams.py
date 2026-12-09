@@ -34,6 +34,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+# Where the check ran, shown at the top of the report. The daily run on a UK
+# home server sets this; GitHub runs leave the default.
+CHECK_LOCATION = os.environ.get(
+    "CHECK_LOCATION",
+    "a GitHub-hosted runner (outside the UK, so UK-only streams may show as failing)",
+)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -156,7 +163,7 @@ def write_report(entries: list[dict], results: dict, out_dir: str, checked_at: s
     lines = [
         "# Stream status",
         "",
-        f"Checked {checked_at} from a GitHub-hosted runner (outside the UK, so UK-only streams may show as failing).",
+        f"Checked {checked_at} from {CHECK_LOCATION}.",
         "",
         f"**{ok} of {len(rows)} streams working.**",
         "",

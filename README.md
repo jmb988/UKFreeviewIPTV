@@ -55,9 +55,9 @@ python3 tools/build.py            # rebuild the playlists
 python3 tools/check_streams.py    # test every stream and write status/report.md
 ```
 
-Each channel can have a few `streams`, best one first. A GitHub Action checks all of them every morning and rebuilds the playlists, so if a channel's main link dies it switches to a backup that still works. BBC radio uses `bbc_radio: <service id>`, which goes through a resolver that keeps up with wherever the BBC moves its streams.
+Each channel can have a few `streams`, best one first. They all get checked every morning and rebuilds the playlists, so if a channel's main link dies it switches to a backup that still works. BBC radio uses `bbc_radio: <service id>`, which goes through a resolver that keeps up with wherever the BBC moves its streams.
 
-That check runs on GitHub's servers outside the UK, so UK-only streams (most BBC TV) will show as failing in the report even when they work fine here.
+The check runs from a server in the UK, because most UK streams (all the BBC ones, for a start) block anything outside the UK. The setup for that is in `tools/uk-checker/`. There's also a manual Check streams action on GitHub, but expect most UK channels to fail on that one.
 
 ## Broken channels, requests, etc.
 

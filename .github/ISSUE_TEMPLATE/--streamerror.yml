@@ -1,18 +1,18 @@
-name: 📺 Channel(s) does not work
-description: Report issues with a channel, or multiple channels.
-title: '[📺 Broken Stream]: '
+name: Channel not working
+description: A channel (or a few) won't play or is broken.
+title: '[Broken]: '
 labels: ['broken']
 
 body:
   - type: markdown
     attributes:
       value: |
-        Please fill out the issue template below to help us resolve the issue. If you are filing an issue over channel 500 showing looped video, this is intentional.
+        Fill this in as best you can. If channel 500 is showing a looping video, that's on purpose, it's the info channel.
 
   - type: input
     attributes:
-      label: Broken channel numbers
-      description: Input the numbers of the affected channels one by one in the text box.
+      label: Channel numbers
+      description: Which channel numbers are broken?
       placeholder: '3, 231, 735-1'
     validations:
       required: true
@@ -35,19 +35,19 @@ body:
   - type: textarea
     attributes:
       label: Additional information
-      placeholder: 'Is there anything else that you need to note down?'
+      placeholder: "Anything else worth knowing? App you're using, error message, etc."
 
   - type: input
     attributes:
-      label: Are there any relevant broken stream reports on IPTV-org/iptv?
-      description: Link the relevant broken stream reports (if there are any) here.
+      label: Same problem reported on iptv-org/iptv? (optional)
+      description: Link it here if so.
       placeholder: 'https://github.com/iptv-org/iptv/issues/12345'
 
   - type: checkboxes
     attributes:
-      label: To prevent spam reports, we need to know whether you are viewing within the UK. The majority of channels are unavailable to viewers outside of the UK, and they may be unavailable to viewers using a Virtual Private Network. We also ask you to check that a stream works within VLC, since it may be an issue with your application.
+      label: Most channels only work from the UK and often not over a VPN. Please also try the stream in VLC, sometimes it's just the app.
       options:
         - label: I'm watching within the UK, and I'm not using a VPN
           required: true
-        - label: I've checked that the stream does not load in VLC
+        - label: I've tried it in VLC and it doesn't work there either
           required: true

@@ -1,40 +1,48 @@
-# Contributing guide
+# Contributing
 
-## What we need
+Thanks for helping out. Things that are most useful right now:
 
-If you want to add stuff, here's what we need and how you can help out:
+- Working stream links for channels that have gone dead
+- New free-to-air UK channels
+- Channel logos (white only, PNG, transparent background) for `tvg-ico/`
+- Guide data for radio stations, which goes to [dp247/Freeview-EPG](https://github.com/dp247/Freeview-EPG) rather than here
 
-* Additional radio stations EPG (contribute at https://github.com/dp247/Freeview-EPG)
-* Readable channel icons (icons must be in white only)
+If you're not sure how to do a PR, just open an issue with the link and I'll add it.
+
+## Where channels go
+
+Use the Freeview number if the channel is on Freeview. If not:
+
+**Radio**
+- On Freeview: use its Freeview number
+- Not on Freeview: 740-798
+
+**TV**
+- Not on Freeview: 800-849
+
+**Alternative streams**
+If the channel is already in the list and you've got a different link for it, put it in 850-899. Always, even if it's a better link. It can get swapped in later once it's been checked.
+
+**Local / regional channels**
+If the channel's Freeview number is only used in its own region (TV Warehouse, TG4 etc.) just use that. Otherwise:
+
+- Wales: 900-909
+- Scotland: 910-919
+- Northern Ireland: 920-929
+- Everywhere else: 930-949 or 970-999
 
 ## Rules
 
-### Channel ordering
+- Free-to-air only. No paid channels (Sky Max etc.), that's the quickest way to get the repo taken down.
+- Use the best quality stream you can find, and put the resolution in the issue/PR if you know it (e.g. 1080p25).
+- No proxies or restreams of links that are already in the list.
+- Test the link in VLC from a UK connection before submitting.
+- Adult channels have to be clearly labelled and kept in their own section, the same way Freeview does it.
 
-I hope this is as clear as I can make it. If you find that someone has already added the channel you want to add, but it's a different link, **ALWAYS** position from 850-899.
+## Logos
 
-#### Radio / Audio-only content
+Logos go in `tvg-ico/` as white PNGs so they look right on dark app backgrounds. Point `tvg-logo` at:
 
-* If the channel is broadcast on Freeview, follow the positioning Freeview uses
-* If it's not broadcast on Freeview, put the channel in the range from 740-798
-
-#### Local channels
-
-Unless the Freeview channel number that the channel has been assigned (if it's available on Freeview that is) is only used in the specific region the channel broadcasts in (e.g. TV Warehouse and TG4), follow these steps:
-
-* For channels intended for Wales, position in the 900-909 range
-* For channels intended for Scotland, position in the 910-919 range
-* For channels intended for Northern Ireland, position in the 920-929 range
-* For all other regions, position in the 930-949 or 970-999 range
-
-#### All other content
-
-If it's available on Freeview, put it where it would usually go. If it's not, you can occupy the 800-849 range.
-
-### Other rules
-
-Here is a few basic things to take note of when contributing:
-- **DO NOT** add any pay to view channels (e.g. Sky Max), else this risks me getting a cease and desist since I'm not operating free to air channels only
-- Please only add channels in the highest quality you can find
-- When adding a channel, if you can, try and mention the quality of the channel that you are adding
-- Pornographic content is accepted, but you must also add clear warnings like Freeview does (blank ADULT section channel) to note that the channel hosts adult content. I cannot review streams due to myself being a minor.
+```
+https://jmb988.github.io/UKFreeviewIPTV/tvg-ico/<file>.png
+```

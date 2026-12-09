@@ -1,18 +1,18 @@
-name: ⚠️ Remove copyrighted content
-description: This form is for copyright owners to remove copyrighted content from this repository.
-title: '[⚠️ Takedown Request]: '
+name: Takedown request
+description: For rights holders who want a channel or link removed.
+title: '[Takedown]: '
 labels: ['copyright-takedowns']
 
 body:
   - type: markdown
     attributes:
       value: |
-        Please take your time to read the entirety of this, and fill out all required boxes. Please be ready to prove that you have the rights to the affected content as well.
+        Please fill in all the required fields. You may be asked to show that you own (or act for whoever owns) the rights.
 
   - type: input
     attributes:
       label: Affected channel numbers
-      description: Please specify the numbers of the affected channels to proceed.
+      description: Which channel numbers?
       placeholder: '5, 21, 56'
     validations:
       required: true
@@ -20,7 +20,7 @@ body:
   - type: input
     attributes:
       label: Full legal name
-      description: Please specify your full legal name so we can proceed.
+      description: Your full legal name, or the company you're acting for
       placeholder: 'John Doe'
     validations:
       required: true
@@ -28,23 +28,23 @@ body:
   - type: textarea
     attributes:
       label: Contact details
-      description: We need a way to reach you to verify information about your takedown request. Emails are preferred.
-      placeholder: 'Please provide a way to contact you to proceed. For example, john@example.com.'
+      description: How to get back to you if anything needs checking. Email is best.
+      placeholder: 'name@example.com'
     validations:
       required: true
 
   - type: markdown
     attributes:
       value: |
-        Legal disclaimer: I do not host any of the content stored on here. This is simply just a collection of free-to-air streams from other websites, which I do not control. By submitting a takedown request here, you should also note that other lists may still include links to the copyrighted streams.
+        Note: this repo doesn't host any of the streams, it's a list of links to free-to-air streams on other sites. Removing them here won't remove them from other lists.
 
   - type: checkboxes
     attributes:
       label: Please confirm the following
       options:
-        - label: I've read the legal disclaimer above
+        - label: I've read the note above
           required: true
         - label: I am the copyright owner or I have gained permission from the copyright owner to take this down
           required: true
-        - label: I understand that if I fail to provide information within the request, it may be closed
+        - label: I understand the request may be closed if information is missing
           required: true

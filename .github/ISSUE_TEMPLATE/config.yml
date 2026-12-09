@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 💬 Ask a question about this project
-    url: https://github.com/ExperiencersInternational/tvsetup/discussions/new?category=q-a
-    about: Ask questions about this project, and get answers from the community.
-  - name: ⚠️ Report an issue with the EPG
+  - name: Problem with the TV guide (EPG)
     url: https://github.com/dp247/Freeview-EPG/issues/new/choose
-    about: Report issues with the electronic programming guide that we use on this repository.
+    about: The guide comes from dp247/Freeview-EPG, so guide problems go there.

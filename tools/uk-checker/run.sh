@@ -23,7 +23,7 @@ run_check() {
     git fetch --quiet origin main
     git reset --quiet --hard origin/main
 
-    python3 tools/check_streams.py
+    python3 tools/check_streams.py --workers 8
     python3 tools/build.py --status status/streams.json
 
     git add status/ config.m3u specialised-lists/ docs/channels.md

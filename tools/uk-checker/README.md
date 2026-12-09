@@ -15,9 +15,12 @@ Most UK streams refuse connections from outside the UK, so checking from GitHub'
 
    ```
    docker run -d --name ukfreeview-checker --restart unless-stopped \
+     --dns 9.9.9.9 --dns 1.1.1.1 \
      -e TZ=Europe/London -e CHECK_HOUR=05 \
      -v /mnt/user/appdata/ukfreeview-checker:/data \
      python:3.12-alpine sh /data/run.sh
    ```
 
 To run a check straight away: `docker exec ukfreeview-checker sh /data/run.sh once`
+
+The `--dns` lines matter. With the router as DNS, lots of lookups failed under load and channels showed as broken when they weren't.

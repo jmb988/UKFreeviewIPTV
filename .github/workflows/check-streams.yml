@@ -1,8 +1,8 @@
 name: Check streams
 
+# The daily check runs from a UK server (see tools/uk-checker), because most
+# UK streams block GitHub's servers. This one is only for a manual run.
 on:
-  schedule:
-    - cron: "0 5 * * *" # daily, 05:00 UTC
   workflow_dispatch:
 
 permissions:

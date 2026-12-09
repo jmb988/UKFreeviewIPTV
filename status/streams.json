@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09 12:09 UTC",
+  "checked_at": "2026-12-09 12:10 UTC",
   "streams": {
     "http://media-ice.musicradio.com/CapitalUKMP3": {
       "code": 200,
@@ -48,12 +48,12 @@
     },
     "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://cdnuk001.broadcastcdn.net/KUK-DAVE/playlist.m3u8": {
       "code": null,
-      "error": "URLError: <urlopen error [Errno -5] Name has no usable address>",
+      "error": "URLError: <urlopen error [Errno -2] Name does not resolve>",
       "ok": false
     },
     "https://cdnuk001.broadcastcdn.net/KUK-POPMAX/tracks-v1a1/playlist.m3u8": {
@@ -93,52 +93,52 @@
     },
     "https://csm-e-ces1aeuw1live102-0ad3dd531b3c30bf5.tls1.yospace.com/csm/live/181023311.m3u8?yo.l=true&yo.ls=2,3,4,5,6&yo.p=3&ref=a1c9d4c18ab942e779c3b0fb86ebf4fdbcf81cad3cfc56b066c275621098fc84&s=web-stv-plus-1&yo.so=0&yo.po=2&yo.pm=true&ru=https%3A%2F%2Fplayer.stv.tv%2Flive%2Fstv-plus-1&yo.oh=Y3NtLWUtc3R2LWViLnRsczEueW9zcGFjZS5jb20=": {
       "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "error": "URLError: <urlopen error [Errno -2] Name does not resolve>",
       "ok": false
     },
     "https://csm-e-stv-eb.tls1.yospace.com/csm/live/139900483.m3u8?yo.l=true&yo.ls=2,3,4,5,6&yo.p=3&ref=a1c9d4c18ab942e779c3b0fb86ebf4fdbcf81cad3cfc56b066c275621098fc84&s=web-stv1-west&yo.so=0&yo.po=2&yo.pm=true&ru=https%3A%2F%2Fplayer.stv.tv%2Flive%2F": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 400,
+      "error": "HTTP 400",
       "ok": false
     },
     "https://d1mpprlbe8tn2j.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/euronewsLive/87O7AhxRUdeeIVqf/ewnsabren_eng.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 404,
+      "error": "HTTP 404",
       "ok": false
     },
     "https://d4de59d01af447a498cb0565ad005588.mediatailor.us-east-1.amazonaws.com/v1/master/82ded7a88773aef3d6dd1fedce15ba2d57eb6bca/viewmedia-7/live_091/HD/playlist.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 404,
+      "error": "HTTP 404",
       "ok": false
     },
     "https://direct.sharp-stream.com/twruk.mp3": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://dx4452e0qv6r9.cloudfront.net/tg4_vod_national.m3u8": {
       "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "error": "URLError: <urlopen error [Errno -5] Name has no usable address>",
       "ok": false
     },
     "https://jmb988.github.io/UKFreeviewIPTV/staticch/info_loop_108030.mp4": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://live-hls-web-aja.getaj.net/AJA/index.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://live-hls-web-aje.getaj.net/AJE/index.m3u8": {
       "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "error": "URLError: <urlopen error [Errno -2] Name does not resolve>",
       "ok": false
     },
     "https://live-hochanda.simplestreamcdn.com/hochanda/live.m3u8": {
@@ -153,13 +153,13 @@
     },
     "https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "error": "variant HTTP 404",
       "ok": false
     },
     "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lo2-1.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8": {
       "code": null,
@@ -172,14 +172,14 @@
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_1xtra&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_6music&bitrate=320000": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_asian_network&bitrate=320000": {
       "code": 200,
@@ -202,9 +202,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_cambridge&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_cornwall&bitrate=320000": {
       "code": 200,
@@ -217,29 +217,29 @@
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_cumbria&bitrate=320000": {
-      "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
-    },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_cymru&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
-    },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_cymru_2&bitrate=320000": {
       "code": 500,
       "error": "HTTP 500",
       "ok": false
     },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_derby&bitrate=320000": {
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_cymru&bitrate=320000": {
       "code": 200,
       "error": null,
       "ok": true
     },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_devon&bitrate=320000": {
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_cymru_2&bitrate=320000": {
+      "code": 200,
+      "error": null,
+      "ok": true
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_derby&bitrate=320000": {
       "code": 500,
       "error": "HTTP 500",
       "ok": false
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_devon&bitrate=320000": {
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_essex&bitrate=320000": {
       "code": 200,
@@ -247,29 +247,29 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live&bitrate=320000": {
+      "code": 200,
+      "error": null,
+      "ok": true
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live_sports_extra&bitrate=320000": {
+      "code": 200,
+      "error": "variant HTTP 403",
+      "ok": false
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_four_extra&bitrate=320000": {
       "code": 500,
       "error": "HTTP 500",
       "ok": false
     },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live_sports_extra&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
-    },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_four_extra&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
-    },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_fourfm&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
-    },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_foyle&bitrate=320000": {
       "code": 200,
       "error": null,
       "ok": true
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_foyle&bitrate=320000": {
+      "code": 500,
+      "error": "HTTP 500",
+      "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_gloucestershire&bitrate=320000": {
       "code": 200,
@@ -288,8 +288,8 @@
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_humberside&bitrate=320000": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_jersey&bitrate=320000": {
       "code": 500,
@@ -297,28 +297,28 @@
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_kent&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_lancashire&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_leeds&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_leicester&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_lincolnshire&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_manchester&bitrate=320000": {
@@ -328,18 +328,18 @@
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_merseyside&bitrate=320000": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_nan_gaidheal&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_newcastle&bitrate=320000": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_norfolk&bitrate=320000": {
       "code": 500,
@@ -347,84 +347,84 @@
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_northampton&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_nottingham&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_one_dance&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_orkney&bitrate=320000": {
-      "code": 200,
-      "error": null,
-      "ok": true
+      "code": 500,
+      "error": "HTTP 500",
+      "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_oxford&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
-    },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_scotland_fm&bitrate=320000": {
       "code": 200,
       "error": null,
       "ok": true
     },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_sheffield&bitrate=320000": {
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_scotland_fm&bitrate=320000": {
       "code": 500,
       "error": "HTTP 500",
       "ok": false
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_sheffield&bitrate=320000": {
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_shetland&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_shropshire&bitrate=320000": {
-      "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_solent&bitrate=320000": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_somerset_sound&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_stoke&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_suffolk&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_surrey&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_sussex&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_three&bitrate=320000": {
       "code": 200,
@@ -437,19 +437,19 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_ulster&bitrate=320000": {
-      "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_wales_fm&bitrate=320000": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_wiltshire&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_york&bitrate=320000": {
       "code": 200,
@@ -457,28 +457,28 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_tees&bitrate=320000": {
+      "code": 500,
+      "error": "HTTP 500",
+      "ok": false
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_three_counties_radio&bitrate=320000": {
+      "code": 500,
+      "error": "HTTP 500",
+      "ok": false
+    },
+    "https://lsn.lv/bbcradio.m3u8?station=bbc_wm&bitrate=320000": {
       "code": 200,
       "error": null,
       "ok": true
     },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_three_counties_radio&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
-    },
-    "https://lsn.lv/bbcradio.m3u8?station=bbc_wm&bitrate=320000": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
-    },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_world_service&bitrate=320000": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=cbeebies_radio&bitrate=320000": {
-      "code": 200,
-      "error": "variant HTTP 410",
+      "code": 500,
+      "error": "HTTP 500",
       "ok": false
     },
     "https://news.sechls01.visionip.tv/live/visiontvuk-international-asharqnews-SD/playlist.m3u8": {
@@ -502,24 +502,24 @@
       "ok": false
     },
     "https://qvcuk-live.akamaized.net/hls/live/2097112/qst/3/3.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 404,
+      "error": "HTTP 404",
       "ok": false
     },
     "https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/3/3.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 404,
+      "error": "HTTP 404",
       "ok": false
     },
     "https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://rt-glb.rttv.com/live/rtnews/playlist.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://stream-mz.planetradio.co.uk/net2bath.aac": {
       "code": null,
@@ -538,8 +538,8 @@
     },
     "https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/pc_hd_abr_v2.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_hd/pc_hd_abr_v2.m3u8": {
       "code": 410,
@@ -567,29 +567,29 @@
       "ok": false
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=3/i=urn:bbc:pips:service:cbbc_hd/t=3840/v=pv14/b=5070016/main.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 404,
+      "error": "HTTP 404",
       "ok": false
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=3/i=urn:bbc:pips:service:cbeebies_hd/t=3840/v=pv14/b=5070016/main.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
+      "code": 404,
+      "error": "HTTP 404",
       "ok": false
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_channel_islands/pc_hd_abr_v2.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east/pc_hd_abr_v2.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/pc_hd_abr_v2.m3u8": {
       "code": 200,
@@ -608,13 +608,13 @@
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_west/pc_hd_abr_v2.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/pc_hd_abr_v2.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.m3u8": {
       "code": 200,
@@ -622,9 +622,9 @@
       "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south/pc_hd_abr_v2.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_east/pc_hd_abr_v2.m3u8": {
       "code": 200,
@@ -633,8 +633,8 @@
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_west/pc_hd_abr_v2.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_wales_hd/pc_hd_abr_v2.m3u8": {
       "code": 200,
@@ -643,8 +643,8 @@
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.m3u8": {
       "code": 200,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west_midlands/pc_hd_abr_v2.m3u8": {
       "code": 200,
@@ -677,14 +677,14 @@
       "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/pc_hd_abr_v2.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/pc_hd_abr_v2.m3u8": {
-      "code": null,
-      "error": "URLError: <urlopen error [Errno -3] Try again>",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     }
   }
 }

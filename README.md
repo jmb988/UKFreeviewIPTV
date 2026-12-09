@@ -29,7 +29,7 @@ Most of these streams only work from inside the UK, and a lot of them don't like
 
 ## What's in it
 
-Around 140 TV channels (BBC, ITV, Channel 4, Channel 5 and plenty of the smaller ones), all the BBC radio stations including the local ones, and some commercial radio. Logos are in `tvg-ico/`. The playlist file itself is the channel list, so check `config.m3u` if you want to see what's there.
+Around 140 TV channels (BBC, ITV, Channel 4, Channel 5 and plenty of the smaller ones), all the BBC radio stations including the local ones, and some commercial radio. Logos are in `tvg-ico/`. The full list is in [docs/channels.md](docs/channels.md), and [status/report.md](status/report.md) shows which streams were working at the last daily check.
 
 Should work in pretty much anything that takes an M3U, e.g. TiviMate, IPTVnator, Kodi (PVR IPTV Simple Client), Jellyfin or VLC. Some apps have trouble with the .mpd (DASH) streams. If a channel doesn't play, try it in VLC first before reporting it.
 
@@ -44,6 +44,20 @@ Freeview numbers are used where the channel is on Freeview. Otherwise:
 - 930-949 and 970-999: other regional/local stuff
 
 More detail in the [contributing guide](docs/contributing_guide.md).
+
+## Keeping the list up to date
+
+`channels.yaml` is where the channels live. The `.m3u` playlists and `docs/channels.md` are built from it, so don't edit those by hand.
+
+```
+pip install pyyaml
+python3 tools/build.py            # rebuild the playlists
+python3 tools/check_streams.py    # test every stream and write status/report.md
+```
+
+Each channel can have a few `streams`, best one first. A GitHub Action checks all of them every morning and rebuilds the playlists, so if a channel's main link dies it switches to a backup that still works. BBC radio uses `bbc_radio: <service id>`, which goes through a resolver that keeps up with wherever the BBC moves its streams.
+
+That check runs on GitHub's servers outside the UK, so UK-only streams (most BBC TV) will show as failing in the report even when they work fine here.
 
 ## Broken channels, requests, etc.
 

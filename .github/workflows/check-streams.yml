@@ -1,0 +1,47 @@
+name: Check streams
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # daily, 05:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-streams
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml
+
+      - name: Check every stream URL
+        run: python3 tools/check_streams.py
+
+      - name: Rebuild playlists, preferring working fallbacks
+        run: python3 tools/build.py --status status/streams.json
+
+      - name: Show report in the run summary
+        run: cat status/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit changes
+        run: |
+          git config user.name "John"
+          git config user.email "244146174+jmb988@users.noreply.github.com"
+          git add status/ config.m3u specialised-lists/ docs/channels.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Update stream status and playlists"
+            git push
+          fi

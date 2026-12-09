@@ -1,0 +1,911 @@
+# UK Freeview IPTV channel list.
+#
+# This file is the single source of truth. Edit it, then run
+#   python3 tools/build.py
+# to regenerate config.m3u, specialised-lists/*.m3u and docs/channels.md.
+# Never edit the .m3u files by hand.
+#
+# Fields:
+#   number     Freeview-style channel number ("719-1" for sub-numbers). See docs/contributing_guide.md.
+#   name       Display name.
+#   id         tvg-id; must match a channel id in the EPG (dp247/Freeview-EPG) for the guide to show.
+#   logo       Logo URL, or a path relative to this repo's GitHub Pages site (e.g. tvg-ico/bbc1-epg.png).
+#   group      group-title: General, News, Shopping, Children, Music, Radio, Data.
+#   streams    Stream URLs, best first. Later ones are fallbacks: when the daily check finds the
+#              first one broken and a later one working, the build uses the working one.
+#   bbc_radio  BBC radio service id (e.g. bbc_radio_one). Expands to resolver URLs that follow the
+#              BBC's current CDN, so these never need editing when the BBC moves streams.
+#   notes      Free text for maintainers; not written to the playlist.
+
+channels:
+- number: '1'
+  name: BBC One
+  id: BBCOneLondonHD.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_hd/pc_hd_abr_v2.m3u8
+- number: '2'
+  name: BBC Two
+  id: BBCTwoHD.uk
+  logo: tvg-ico/bbc2-epg.png
+  group: General
+  streams:
+  - https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/pc_hd_abr_v2.m3u8
+- number: '3'
+  name: STV
+  id: STVCentral.uk
+  logo: tvg-ico/stv-epg.png
+  group: General
+  streams:
+  - https://csm-e-stv-eb.tls1.yospace.com/csm/live/139900483.m3u8?yo.l=true&yo.ls=2,3,4,5,6&yo.p=3&ref=a1c9d4c18ab942e779c3b0fb86ebf4fdbcf81cad3cfc56b066c275621098fc84&s=web-stv1-west&yo.so=0&yo.po=2&yo.pm=true&ru=https%3A%2F%2Fplayer.stv.tv%2Flive%2F
+- number: '7'
+  name: BBC Three
+  id: BBCThreeHD.uk
+  logo: tvg-ico/bbc3-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/pc_hd_abr_v2.m3u8
+- number: '9'
+  name: BBC Four
+  id: BBCFourHD.uk
+  logo: tvg-ico/bbc4-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.m3u8
+  notes: was marked blocked upstream
+- number: '16'
+  name: QVC
+  id: QVC.uk
+  logo: tvg-ico/qvc-epg.png
+  group: Shopping
+  streams:
+  - https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/3/3.m3u8
+- number: '19'
+  name: Dave
+  id: UAndDave.uk
+  logo: tvg-ico/dave-epg.png
+  group: General
+  streams:
+  - https://cdnuk001.broadcastcdn.net/KUK-DAVE/playlist.m3u8
+- number: '22'
+  name: TJC
+  id: TJC.uk
+  group: Shopping
+  streams:
+  - https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
+- number: '35'
+  name: STV+1
+  id: STVCentralPlus1.uk
+  group: General
+  streams:
+  - https://csm-e-ces1aeuw1live102-0ad3dd531b3c30bf5.tls1.yospace.com/csm/live/181023311.m3u8?yo.l=true&yo.ls=2,3,4,5,6&yo.p=3&ref=a1c9d4c18ab942e779c3b0fb86ebf4fdbcf81cad3cfc56b066c275621098fc84&s=web-stv-plus-1&yo.so=0&yo.po=2&yo.pm=true&ru=https%3A%2F%2Fplayer.stv.tv%2Flive%2Fstv-plus-1&yo.oh=Y3NtLWUtc3R2LWViLnRsczEueW9zcGFjZS5jb20=
+- number: '37'
+  name: QVC Beauty
+  id: QVCBeauty.uk
+  group: Shopping
+  streams:
+  - https://qvcuk-live.akamaized.net/hls/live/2097112/qby/3/3.m3u8
+- number: '38'
+  name: QVC Style
+  id: QVCStyle.uk
+  group: Shopping
+  streams:
+  - https://qvcuk-live.akamaized.net/hls/live/2097112/qst/3/3.m3u8
+- number: '45'
+  name: Gems TV
+  id: GemsTV.uk
+  group: Shopping
+  streams:
+  - https://lo2-1.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8
+- number: '53'
+  name: TG4
+  id: TG4.ie
+  group: General
+  streams:
+  - https://dx4452e0qv6r9.cloudfront.net/tg4_vod_national.m3u8
+  notes: was marked timeout upstream
+- number: '72'
+  name: Jewellery Maker
+  id: JewelleryMaker.uk
+  group: Shopping
+  streams:
+  - https://lo2-1.gemporia.com/abrjewellerymaker/smil:livestreamFullHD.smil/playlist.m3u8
+- number: '84'
+  name: PBS America
+  id: PBSAmerica.uk
+  logo: tvg-ico/pbs-epg.png
+  group: General
+  streams:
+  - https://pbs-samsunguk.amagi.tv/playlist.m3u8
+- number: '85'
+  name: Create & Craft
+  id: CreateandCraft.uk
+  logo: tvg-ico/createandcraft-epg.png
+  group: Shopping
+  streams:
+  - https://live-hochanda.simplestreamcdn.com/hochanda/live.m3u8
+- number: '87'
+  name: TV Warehouse
+  id: TVWarehouse.uk
+  group: Shopping
+  streams:
+  - https://tvwarehouse.r.worldssl.net/mystream.m3u8
+- number: '201'
+  name: CBBC
+  id: CBBC.uk
+  logo: tvg-ico/cbbc-epg.png
+  group: Children
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/pc_hd_abr_v2.m3u8
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=3/i=urn:bbc:pips:service:cbbc_hd/t=3840/v=pv14/b=5070016/main.m3u8
+  notes: was marked blocked upstream
+- number: '202'
+  name: CBeebies
+  id: CBeebies.uk
+  logo: tvg-ico/cbeebies-epg.png
+  group: Children
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/pc_hd_abr_v2.m3u8
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=3/i=urn:bbc:pips:service:cbeebies_hd/t=3840/v=pv14/b=5070016/main.m3u8
+  notes: was marked blocked upstream
+- number: '206'
+  name: POP Max
+  id: PopMax.uk
+  group: Children
+  streams:
+  - https://cdnuk001.broadcastcdn.net/KUK-POPMAX/tracks-v1a1/playlist.m3u8
+- number: '207'
+  name: Tiny POP
+  id: TinyPop.uk
+  group: Children
+  streams:
+  - https://cdnuk001.broadcastcdn.net/KUK-TINYPOP/tracks-v1a1/playlist.m3u8
+- number: '231'
+  name: BBC News
+  id: BBCNews.uk
+  logo: tvg-ico/bbcnews-epg.png
+  group: News
+  streams:
+  - https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/pc_hd_abr_v2.m3u8
+- number: '232'
+  name: BBC Parliament
+  id: BBCParliament.uk
+  logo: tvg-ico/bbcparliament-epg.png
+  group: News
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/pc_hd_abr_v2.m3u8
+- number: '235'
+  name: Al Jazeera English
+  id: AlJazeeraEnglish.qa
+  logo: https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png
+  group: News
+  streams:
+  - https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+  notes: stream URL was missing upstream; this is Al Jazeera's own HLS feed
+- number: '237'
+  name: TalkTV
+  id: TalkTV.uk
+  logo: https://static.wikia.nocookie.net/logopedia/images/0/09/TalkTV_New_Logo.png/revision/latest?cb=20220504114009
+  group: News
+  streams:
+  - https://live-talktv-ssai.simplestreamcdn.com/v1/master/82267e84b9e5053b3fd0ade12cb1a146df74169a/talktv-live/index.m3u8
+- number: '272'
+  name: Asharq News (Arabic)
+  id: AsharqNews.uk
+  logo: https://static.wikia.nocookie.net/logopedia/images/5/58/AsharqNews2020.png/revision/latest?cb=20221010150322
+  group: News
+  streams:
+  - https://news.sechls01.visionip.tv/live/visiontvuk-international-asharqnews-SD/playlist.m3u8
+- number: '273'
+  name: Al Arabiya (Arabic)
+  id: AlArabiya.uk
+  logo: https://static.wikia.nocookie.net/logopedia/images/f/fd/AlArabiya2020.png/revision/latest?cb=20200509142618
+  group: News
+  streams:
+  - https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+- number: '286'
+  name: Al Jazeera Arabic
+  id: AlJazeeraArabic.qa
+  group: News
+  streams:
+  - https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+  notes: was marked timeout upstream
+- number: '287'
+  name: WION
+  id: WION.in
+  logo: tvg-ico/wion-epg.png
+  group: News
+  streams:
+  - https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
+- number: '500'
+  name: TVsetup Intro
+  id: Information.uk
+  logo: staticch/information-black.png
+  group: Data
+  streams:
+  - https://jmb988.github.io/UKFreeviewIPTV/staticch/info_loop_108030.mp4
+- number: '700'
+  name: BBC Radio 1
+  id: BBCR1.uk
+  logo: tvg-ico/bbcrd1-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_one
+- number: '701'
+  name: BBC Radio 1Xtra
+  id: BBCR1X.uk
+  logo: tvg-ico/bbcrd1x-epg.png
+  group: Radio
+  bbc_radio: bbc_1xtra
+- number: '702'
+  name: BBC Radio 2
+  id: BBCR2.uk
+  logo: tvg-ico/bbcrd2-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_two
+- number: '703'
+  name: BBC Radio 3
+  id: BBCR3.uk
+  logo: tvg-ico/bbcrd3-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_three
+- number: '704'
+  name: BBC Radio 4
+  id: BBCR4FM.uk
+  logo: tvg-ico/bbcrd4-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_fourfm
+- number: '705'
+  name: BBC Radio 5 Live
+  id: BBCR5L.uk
+  logo: tvg-ico/bbcrd5l-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_five_live
+- number: '706'
+  name: BBC Radio 5 Sports Extra
+  id: BBCR5SX.uk
+  logo: tvg-ico/bbcrd5s-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_five_live_sports_extra
+- number: '707'
+  name: BBC Radio 6 Music
+  id: BBCR6M.uk
+  logo: tvg-ico/bbcrd6-epg.png
+  group: Radio
+  bbc_radio: bbc_6music
+- number: '708'
+  name: BBC Radio 4 Extra
+  id: BBCR4EX.uk
+  logo: tvg-ico/bbcrd4x-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_four_extra
+- number: '709'
+  name: BBC Radio Asian Network
+  id: BBCRAsianNetwork.uk
+  logo: tvg-ico/bbcasiannet-epg.png
+  group: Radio
+  bbc_radio: bbc_asian_network
+- number: '710'
+  name: BBC World Service
+  id: BBCWorldService.uk
+  logo: tvg-ico/bbcws-epg.png
+  group: Radio
+  bbc_radio: bbc_world_service
+- number: '716'
+  name: Greatest Hits Radio (Bath and South West)
+  id: GreatestHitsSouthWest.uk
+  group: Radio
+  streams:
+  - https://stream-mz.planetradio.co.uk/net2bath.aac
+  notes: was marked timeout upstream
+- number: '718'
+  name: Smooth Radio
+  id: SmoothRadio.uk
+  logo: https://www.smoothradio.com/assets_v4r/dist/combined/img/smooth-logo_desktop.png
+  group: Radio
+  streams:
+  - http://media-ice.musicradio.com/SmoothUKMP3
+- number: 719-1
+  name: BBC Radio Leeds
+  id: BBCRadioLeeds.uk
+  logo: tvg-ico/bbcrdleeds-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_leeds
+- number: 719-2
+  name: BBC Radio Jersey
+  id: BBCRadioJersey.uk
+  logo: tvg-ico/bbcrdjersey-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_jersey
+- number: 719-3
+  name: BBC Radio Bristol
+  id: BBCRadioBristol.uk
+  logo: tvg-ico/bbcrdbristol-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_bristol
+- number: 719-4
+  name: BBC Radio Berkshire
+  id: BBCRadioBerkshire.uk
+  logo: tvg-ico/bbcrdberkshire-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_berkshire
+- number: 719-5
+  name: BBC Radio CWR
+  id: BBCRadioCWR.uk
+  logo: tvg-ico/bbcrdcwr-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_coventry_warwickshire
+- number: 719-6
+  name: BBC Radio Kent
+  id: BBCRadioKent.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/BBC_Radio_Kent_2022.svg/1280px-BBC_Radio_Kent_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_kent
+- number: 719-7
+  name: BBC Radio Manchester
+  id: BBCRadioManchester.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/BBC_Radio_Manchester_2022.svg/1280px-BBC_Radio_Manchester_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_manchester
+- number: 719-8
+  name: BBC Radio Newcastle
+  id: BBCRadioNewcastle.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BBC_Radio_Newcastle_2022.svg/1280px-BBC_Radio_Newcastle_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_newcastle
+- number: 719-9
+  name: BBC Radio Norfolk
+  id: BBCRadioNorfolk.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/BBC_Radio_Norfolk_2022.svg/1280px-BBC_Radio_Norfolk_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_norfolk
+- number: 719-10
+  name: BBC Radio Scotland
+  id: BBCRScotland.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/BBC_Radio_Scotland_2022.svg/1280px-BBC_Radio_Scotland_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_scotland_fm
+- number: 719-11
+  name: BBC Radio Ulster
+  id: BBCRUlster.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/BBC_Radio_Ulster_2022.svg/1280px-BBC_Radio_Ulster_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_ulster
+- number: 719-12
+  name: BBC Radio Wales
+  id: BBCRWales.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/BBC_Radio_Wales_2022.svg/1280px-BBC_Radio_Wales_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_wales_fm
+- number: 720-1
+  name: BBC Radio Hereford and Worcester
+  id: BBCRadioHW.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/BBC_Hereford_%26_Worcester_2022.svg/1280px-BBC_Hereford_%26_Worcester_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_hereford_worcester
+- number: 720-2
+  name: BBC Radio Cymru (Welsh)
+  id: BBCRadioCymru.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Radio_Cymru_2022.svg/1280px-BBC_Radio_Cymru_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_cymru
+- number: 720-3
+  name: BBC Radio Devon
+  id: BBCRadioDevon.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/BBC_Radio_Devon_2022.svg/1280px-BBC_Radio_Devon_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_devon
+- number: 720-4
+  name: BBC Radio Foyle
+  id: BBCRadioFoyle.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/BBC_Radio_Foyle_2022.svg/1280px-BBC_Radio_Foyle_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_foyle
+- number: 720-5
+  name: BBC Radio Lancashire
+  id: BBCRadioLancashire.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/BBC_Radio_Lancashire_2022.svg/1280px-BBC_Radio_Lancashire_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_lancashire
+- number: 720-6
+  name: BBC Radio nan Gàidheal (Gaelic)
+  id: BBCRadioGaidhael.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/BBC_Radio_nan_G%C3%A0idheal_2022.svg/1280px-BBC_Radio_nan_G%C3%A0idheal_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_nan_gaidheal
+- number: 720-7
+  name: BBC Radio Nottingham
+  id: BBCRadioNottingham.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/BBC_Radio_Nottingham_2022.svg/1280px-BBC_Radio_Nottingham_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_nottingham
+- number: 720-8
+  name: BBC Radio Suffolk
+  id: BBCRadioSuffolk.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/BBC_Radio_Suffolk_2022.svg/1280px-BBC_Radio_Suffolk_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_suffolk
+- number: 720-9
+  name: BBC Radio Sussex
+  id: BBCRadioSussex.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/BBC_Radio_Sussex_2022.svg/1280px-BBC_Radio_Sussex_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_sussex
+- number: 720-10
+  name: BBC Radio York
+  id: BBCRadioYork.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/BBC_Radio_York_2022.svg/1280px-BBC_Radio_York_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_york
+- number: 720-11
+  name: BBC Radio Three Counties
+  id: BBCRadioThreeCounties.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/BBC_Three_Counties_Radio_2022.svg/1280px-BBC_Three_Counties_Radio_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_three_counties_radio
+- number: 721-1
+  name: BBC Radio Cornwall
+  id: BBCRadioCornwall.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/BBC_Radio_Cornwall_2022.svg/1280px-BBC_Radio_Cornwall_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_cornwall
+- number: 721-2
+  name: BBC Radio Cumbria
+  id: BBCRadioCumbria.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/BBC_Radio_Cumbria_2022.svg/1280px-BBC_Radio_Cumbria_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_cumbria
+- number: 721-3
+  name: BBC Radio Cymru 2
+  id: BBCRadioCymru2.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/BBC_Radio_Cymru_2_2022.svg/1280px-BBC_Radio_Cymru_2_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_cymru_2
+- number: 721-4
+  name: BBC Radio Guernsey
+  id: BBCRadioGuernsey.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/BBC_Radio_Guernsey_2022.svg/1280px-BBC_Radio_Guernsey_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_guernsey
+- number: 721-5
+  name: BBC Radio Humberside
+  id: BBCRadioHumberside.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/BBC_Radio_Humberside_2022.svg/1280px-BBC_Radio_Humberside_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_humberside
+- number: 721-6
+  name: BBC Radio Leicester
+  id: BBCRadioLeicester.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/BBC_Radio_Leicester_2022.svg/1280px-BBC_Radio_Leicester_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_leicester
+- number: 721-7
+  name: BBC Radio London
+  id: BBCRadioLondon.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BBC_Radio_London_%282022%29.svg/1280px-BBC_Radio_London_%282022%29.svg.png
+  group: Radio
+  bbc_radio: bbc_london
+- number: 721-8
+  name: BBC Radio Shropshire
+  id: BBCRadioShropshire.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/BBC_Radio_Shropshire_2022.svg/1280px-BBC_Radio_Shropshire_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_shropshire
+- number: 721-9
+  name: BBC Radio Wiltshire
+  id: BBCRadioWiltshire.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BBC_Radio_Wiltshire_2022.svg/1280px-BBC_Radio_Wiltshire_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_wiltshire
+- number: 722-1
+  name: BBC Radio Cambridgeshire
+  id: BBCRadioCambridgeshire.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/BBC_Radio_Cambridgeshire_2022.svg/1280px-BBC_Radio_Cambridgeshire_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_cambridge
+- number: 722-2
+  name: BBC Radio Lincolnshire
+  id: BBCRadioLincolnshire.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/BBC_Radio_Lincolnshire_2022.svg/1280px-BBC_Radio_Lincolnshire_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_lincolnshire
+- number: 722-3
+  name: BBC Radio Merseyside
+  id: BBCRadioMerseyside.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/BBC_Radio_Merseyside_2022.svg/1280px-BBC_Radio_Merseyside_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_merseyside
+- number: 722-4
+  name: BBC Radio Oxford
+  id: BBCRadioOxford.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/BBC_Radio_Oxford_2022.svg/1280px-BBC_Radio_Oxford_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_oxford
+- number: 722-5
+  name: BBC Radio Solent
+  id: BBCRadioSolent.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/BBC_Radio_Solent_2022.svg/1280px-BBC_Radio_Solent_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_solent
+- number: 722-6
+  name: BBC Radio Somerset
+  id: BBCRadioSomerset.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/BBC_Radio_Somerset_2022.svg/1280px-BBC_Radio_Somerset_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_somerset_sound
+- number: 722-7
+  name: BBC Radio Surrey
+  id: BBCRadioSurrey.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/BBC_Radio_Surrey_2022.svg/1280px-BBC_Radio_Surrey_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_radio_surrey
+- number: 722-8
+  name: BBC Radio Tees
+  id: BBCRadioTees.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/BBC_Radio_Tees_2022.svg/1280px-BBC_Radio_Tees_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_tees
+- number: 722-9
+  name: BBC Radio WM
+  id: BBCRadioWM.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/BBC_Radio_WM_logo_2022.svg/1280px-BBC_Radio_WM_logo_2022.svg.png
+  group: Radio
+  bbc_radio: bbc_wm
+- number: '724'
+  name: Capital
+  id: CapitalRadio.uk
+  logo: https://upload.wikimedia.org/wikipedia/en/thumb/b/b8/Capital_2022.svg/1024px-Capital_2022.svg.png
+  group: Radio
+  streams:
+  - http://media-ice.musicradio.com/CapitalUKMP3
+- number: '726'
+  name: BBC Radio Stoke
+  id: BBCRadioStoke.uk
+  logo: tvg-ico/bbcstoke-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_stoke
+- number: '728'
+  name: Heart Radio
+  id: HeartRadio.uk
+  logo: https://upload.wikimedia.org/wikipedia/en/thumb/0/05/The_Heart_Network_logo.svg/1024px-The_Heart_Network_logo.svg.png
+  group: Radio
+  streams:
+  - http://media-ice.musicradio.com/HeartUKMP3
+- number: '731'
+  name: Classic FM
+  id: ClassicFM.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Classic_FM_logo.svg/1024px-Classic_FM_logo.svg.png
+  group: Radio
+  streams:
+  - http://media-ice.musicradio.com/ClassicFMMP3
+- number: '732'
+  name: LBC
+  id: LBCRadio.uk
+  logo: https://upload.wikimedia.org/wikipedia/en/3/30/LBC_Radio.png
+  group: Radio
+  streams:
+  - http://media-ice.musicradio.com/LBCUKMP3
+- number: '732'
+  name: Trans World Radio
+  id: TransWorldRadio.uk
+  logo: https://upload.wikimedia.org/wikipedia/en/0/0f/Trans_World_Radio_logo.png
+  group: Radio
+  streams:
+  - https://direct.sharp-stream.com/twruk.mp3
+- number: '733'
+  name: Trans World Radio
+  id: TransWorldRadio.uk
+  logo: https://upload.wikimedia.org/wikipedia/en/0/0f/Trans_World_Radio_logo.png
+  group: Radio
+  streams:
+  - https://direct.sharp-stream.com/twruk.mp3
+- number: 734-1
+  name: BBC Essex
+  id: BBCRadioEssex.uk
+  logo: tvg-ico/bbcessex-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_essex
+- number: 734-2
+  name: BBC Radio Northampton
+  id: BBCRadioNorthampton.uk
+  logo: tvg-ico/bbcnorthampton-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_northampton
+- number: 734-3
+  name: BBC Radio Sheffield
+  id: BBCRadioSheffield.uk
+  logo: tvg-ico/bbcsheff-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_sheffield
+- number: 735-1
+  name: BBC Radio Gloucestershire
+  id: BBCRadioGloucestershire.uk
+  logo: tvg-ico/bbcglos-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_gloucestershire
+- number: 735-2
+  name: BBC Radio Derby
+  id: BBCRadioDerby.uk
+  logo: tvg-ico/bbcderby-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_derby
+- number: '740'
+  name: BBC Radio Orkney
+  id: BBCRadioOrkney.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/1/10/BBC_Radio_Orkney.png
+  group: Radio
+  bbc_radio: bbc_radio_orkney
+- number: '741'
+  name: BBC Radio Shetland
+  id: BBCRadioShetland.uk
+  logo: https://upload.wikimedia.org/wikipedia/commons/b/be/BBC_Radio_Shetland.png
+  group: Radio
+  bbc_radio: bbc_radio_shetland
+- number: '742'
+  name: BBC Radio 1 Dance
+  id: BBCRadio1D.uk
+  logo: tvg-ico/bbcrd1d-epg.png
+  group: Radio
+  bbc_radio: bbc_radio_one_dance
+- number: '744'
+  name: CBeebies Radio
+  id: CBeebiesRadio.uk
+  logo: tvg-ico/cbeebiesrd-epg.png
+  group: Radio
+  bbc_radio: cbeebies_radio
+- number: '750'
+  name: talkRADIO
+  id: talkRADIO.uk
+  logo: https://static.wikia.nocookie.net/logopedia/images/b/bc/Talkradio-thumbnail.png/revision/latest?cb=20220425102217
+  group: Radio
+  streams:
+  - http://radio.talkradio.co.uk/stream
+- number: '751'
+  name: Virgin Radio
+  id: VirginRadio.uk
+  logo: https://static.wikia.nocookie.net/logopedia/images/d/d1/VirginRadio.png/revision/latest?cb=20190729114634
+  group: Radio
+  streams:
+  - http://radio.virginradio.co.uk/stream
+- number: '752'
+  name: Times Radio
+  id: TimesRadio.uk
+  logo: https://static.wikia.nocookie.net/logopedia/images/c/ca/TIMES_RADIO_%282020%29.png/revision/latest?cb=20200711195515
+  group: Radio
+  streams:
+  - http://timesradio.wireless.radio/stream
+- number: '800'
+  name: France 24 English
+  id: France24English.fr
+  group: News
+  streams:
+  - https://d4de59d01af447a498cb0565ad005588.mediatailor.us-east-1.amazonaws.com/v1/master/82ded7a88773aef3d6dd1fedce15ba2d57eb6bca/viewmedia-7/live_091/HD/playlist.m3u8
+  notes: was marked timeout upstream
+- number: '801'
+  name: 4Music
+  id: 4Music.uk
+  group: Music
+  streams:
+  - https://csm-e-boxplus.tls1.yospace.com/csm/extlive/boxplus01,boxhits-alldev.m3u8?spotxc1=195996&spotxc2=190878&yo.up=https://boxtv.secure.footprint.net/boxhits/
+  notes: was marked timeout upstream
+- number: '802'
+  name: Euronews
+  id: EuronewsEnglish.fr
+  group: News
+  streams:
+  - https://d1mpprlbe8tn2j.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/euronewsLive/87O7AhxRUdeeIVqf/ewnsabren_eng.m3u8
+  notes: was marked timeout upstream
+- number: '803'
+  name: The Box
+  id: TheBoxUK.uk
+  group: Music
+  streams:
+  - https://csm-e-boxplus.tls1.yospace.com/csm/extlive/boxplus01,thebox-alldev.m3u8?yo.up=https://boxtv.secure.footprint.net/thebox/
+- number: '804'
+  name: NHK World Japan
+  id: NHKWorldJapan.jp
+  group: News
+  streams:
+  - https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index_4M.m3u8
+- number: '805'
+  name: Now 80s
+  id: Now80s.uk
+  group: Music
+  streams:
+  - https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
+- number: '806'
+  name: Kiss TV
+  id: KissTVUK.uk
+  group: Music
+  streams:
+  - https://csm-e-boxplus.tls1.yospace.com/csm/extlive/boxplus01,kiss-alldev.m3u8?spotxc1=195996&spotxc2=190878&yo.up=https://boxtv.secure.footprint.net/kiss/
+- number: '807'
+  name: RT International
+  id: RTUK.uk
+  logo: tvg-ico/rt-epg.png
+  group: News
+  streams:
+  - https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
+- number: '808'
+  name: Bloomberg
+  id: BloombergTVEurope.uk
+  group: News
+  streams:
+  - https://bloomberg-bloomberg-1-ie.samsung.wurl.com/manifest/playlist.m3u8
+  notes: was marked timeout upstream
+- number: '809'
+  name: Kerrang! TV
+  id: Kerrang.uk
+  group: Music
+  streams:
+  - https://csm-e-boxplus.tls1.yospace.com/csm/extlive/boxplus01,kerrang-alldev.m3u8?yo.up=http://boxtv-origin-elb.cds1.yospace.com/uploads/kerrang/
+- number: '810'
+  name: Magic TV
+  id: Magic.uk
+  group: Music
+  streams:
+  - https://csm-e-boxplus.tls1.yospace.com/csm/extlive/boxplus01,magic-alldev.m3u8?yo.up=https%3A%2F%2Fboxtv.secure.footprint.net%2Fmagic%2F&spotxc1=195996&spotxc2=190878
+- number: '850'
+  name: BBC News (alternative stream)
+  id: BBCNews.uk
+  logo: https://i.imgur.com/GjICLWN.png
+  group: News
+  streams:
+  - https://vs-hls-push-uk-live.akamaized.net/x=3/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+- number: '900'
+  name: S4C (Welsh)
+  id: S4C.uk
+  logo: tvg-ico/s4c-epg.png
+  group: General
+  streams:
+  - https://live-uk.s4c-cdn.co.uk/out/v1/a0134f1fd5a2461b9422b574566d4442/live_uk.m3u8
+  notes: was marked blocked upstream
+- number: '910'
+  name: BBC Alba (Gaelic)
+  id: BBCAlba.uk
+  logo: tvg-ico/bbcalba-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=3/i=urn:bbc:pips:service:bbc_alba/mobile_wifi_main_sd_abr_v2_akamai_hls_live_http.m3u8
+  notes: was marked blocked upstream
+- number: '911'
+  name: BBC Scotland
+  id: BBCScotland.uk
+  logo: tvg-ico/bbcscot-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=3/i=urn:bbc:pips:service:bbc_scotland_hd/mobile_wifi_main_sd_abr_v2_akamai_hls_live_http.m3u8
+  notes: was marked blocked upstream
+- number: '950'
+  name: TVsetup BBC Regional Channels
+  id: BBCRegionalChannels.uk
+  logo: staticch/information-black.png
+  group: Data
+  streams:
+  - https://jmb988.github.io/UKFreeviewIPTV/staticch/info_loop_108030.mp4
+- number: '951'
+  name: BBC One London
+  id: BBCOneLondonHD.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/pc_hd_abr_v2.m3u8
+- number: '952'
+  name: BBC One North East & Cumbria
+  id: BBCOneNorthEastCumbria.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/pc_hd_abr_v2.m3u8
+- number: '953'
+  name: BBC One North West
+  id: BBCOneNorthWest.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_west/pc_hd_abr_v2.m3u8
+- number: '954'
+  name: BBC One Yorkshire
+  id: BBCOneYorkshire.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_yorkshire/pc_hd_abr_v2.m3u8
+- number: '955'
+  name: BBC One East Yorkshire & Lincolnshire
+  id: BBCOneYorksLincs.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/pc_hd_abr_v2.m3u8
+- number: '956'
+  name: BBC One West Midlands
+  id: BBCOneWestMidlands.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west_midlands/pc_hd_abr_v2.m3u8
+- number: '957'
+  name: BBC One East Midlands
+  id: BBCOneEastMidlands.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east_midlands/pc_hd_abr_v2.m3u8
+- number: '958'
+  name: BBC One East
+  id: BBCOneEast.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_east/pc_hd_abr_v2.m3u8
+- number: '959'
+  name: BBC One South East
+  id: BBCOneSouthEast.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_east/pc_hd_abr_v2.m3u8
+- number: '960'
+  name: BBC One West
+  id: BBCOneWest.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west/pc_hd_abr_v2.m3u8
+- number: '961'
+  name: BBC One South
+  id: BBCOneSouth.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south/pc_hd_abr_v2.m3u8
+- number: '962'
+  name: BBC One South West
+  id: BBCOneSouthWest.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_south_west/pc_hd_abr_v2.m3u8
+- number: '963'
+  name: BBC One Channel Islands
+  id: BBCOneChannelIslands.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_channel_islands/pc_hd_abr_v2.m3u8
+- number: '964'
+  name: BBC One Scotland
+  id: BBCOneScotHD.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_scotland_hd/pc_hd_abr_v2.m3u8
+- number: '965'
+  name: BBC One Wales
+  id: BBCOneWalesHD.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_wales_hd/pc_hd_abr_v2.m3u8
+- number: '966'
+  name: BBC One Northern Ireland
+  id: BBCOneNorthernIreland.uk
+  logo: tvg-ico/bbc1-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_northern_ireland_hd/pc_hd_abr_v2.m3u8
+- number: '968'
+  name: BBC Two Wales
+  id: BBCTwoWales.uk
+  logo: tvg-ico/bbc2wa-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_wales_digital/pc_hd_abr_v2.m3u8
+- number: '969'
+  name: BBC Two Northern Ireland
+  id: BBCTwoNorthernIreland.uk
+  logo: tvg-ico/bbc2ni-epg.png
+  group: General
+  streams:
+  - https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8

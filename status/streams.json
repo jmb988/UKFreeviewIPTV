@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11 05:00 UTC",
+  "checked_at": "2026-12-12 05:00 UTC",
   "streams": {
     "http://media-ice.musicradio.com/CapitalUKMP3": {
       "code": 200,
@@ -177,9 +177,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_6music&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_asian_network&bitrate=320000": {
       "code": 200,
@@ -237,9 +237,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_devon&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_essex&bitrate=320000": {
       "code": 200,
@@ -267,9 +267,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_foyle&bitrate=320000": {
-      "code": 200,
-      "error": null,
-      "ok": true
+      "code": 500,
+      "error": "HTTP 500",
+      "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_gloucestershire&bitrate=320000": {
       "code": 200,
@@ -277,9 +277,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_guernsey&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_hereford_worcester&bitrate=320000": {
       "code": 200,
@@ -312,9 +312,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_leicester&bitrate=320000": {
-      "code": 200,
-      "error": null,
-      "ok": true
+      "code": 500,
+      "error": "HTTP 500",
+      "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_lincolnshire&bitrate=320000": {
       "code": 200,
@@ -327,9 +327,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_merseyside&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_nan_gaidheal&bitrate=320000": {
       "code": 200,
@@ -397,9 +397,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_solent&bitrate=320000": {
-      "code": 200,
-      "error": null,
-      "ok": true
+      "code": 500,
+      "error": "HTTP 500",
+      "ok": false
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_somerset_sound&bitrate=320000": {
       "code": 200,
@@ -407,9 +407,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_stoke&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_suffolk&bitrate=320000": {
       "code": 200,
@@ -417,9 +417,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_surrey&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_sussex&bitrate=320000": {
       "code": 200,
@@ -437,9 +437,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_ulster&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_wales_fm&bitrate=320000": {
       "code": 200,
@@ -447,9 +447,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_wiltshire&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_york&bitrate=320000": {
       "code": 200,
@@ -457,9 +457,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_tees&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_three_counties_radio&bitrate=320000": {
       "code": 200,
@@ -467,9 +467,9 @@
       "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_wm&bitrate=320000": {
-      "code": 500,
-      "error": "HTTP 500",
-      "ok": false
+      "code": 200,
+      "error": null,
+      "ok": true
     },
     "https://lsn.lv/bbcradio.m3u8?station=bbc_world_service&bitrate=320000": {
       "code": 200,

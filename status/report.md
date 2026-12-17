@@ -1,8 +1,8 @@
 # Stream status
 
-Checked 2026-12-16 05:00 UTC from a home server in the UK.
+Checked 2026-12-17 05:00 UTC from a home server in the UK.
 
-**94 of 139 streams working.**
+**92 of 139 streams working.**
 
 | No. | Channel | Status | Detail | Source |
 |-|-|-|-|-|
@@ -19,10 +19,8 @@ Checked 2026-12-16 05:00 UTC from a home server in the UK.
 | 287 | WION | ok |  | primary |
 | 500 | TVsetup Intro | ok |  | primary |
 | 700 | BBC Radio 1 | ok |  | primary |
-| 701 | BBC Radio 1Xtra | ok |  | primary |
 | 702 | BBC Radio 2 | ok |  | primary |
 | 703 | BBC Radio 3 | ok |  | primary |
-| 704 | BBC Radio 4 | ok |  | primary |
 | 705 | BBC Radio 5 Live | ok |  | primary |
 | 707 | BBC Radio 6 Music | ok |  | primary |
 | 708 | BBC Radio 4 Extra | ok |  | primary |
@@ -30,24 +28,25 @@ Checked 2026-12-16 05:00 UTC from a home server in the UK.
 | 710 | BBC World Service | ok |  | primary |
 | 718 | Smooth Radio | ok |  | primary |
 | 719-1 | BBC Radio Leeds | ok |  | primary |
+| 719-2 | BBC Radio Jersey | ok |  | primary |
 | 719-3 | BBC Radio Bristol | ok |  | primary |
 | 719-4 | BBC Radio Berkshire | ok |  | primary |
 | 719-5 | BBC Radio CWR | ok |  | primary |
 | 719-6 | BBC Radio Kent | ok |  | primary |
 | 719-7 | BBC Radio Manchester | ok |  | primary |
 | 719-8 | BBC Radio Newcastle | ok |  | primary |
+| 719-9 | BBC Radio Norfolk | ok |  | primary |
 | 719-10 | BBC Radio Scotland | ok |  | primary |
 | 719-11 | BBC Radio Ulster | ok |  | primary |
-| 720-1 | BBC Radio Hereford and Worcester | ok |  | primary |
+| 719-12 | BBC Radio Wales | ok |  | primary |
 | 720-2 | BBC Radio Cymru (Welsh) | ok |  | primary |
 | 720-3 | BBC Radio Devon | ok |  | primary |
-| 720-4 | BBC Radio Foyle | ok |  | primary |
 | 720-5 | BBC Radio Lancashire | ok |  | primary |
-| 720-6 | BBC Radio nan Gàidheal (Gaelic) | ok |  | primary |
 | 720-7 | BBC Radio Nottingham | ok |  | primary |
 | 720-8 | BBC Radio Suffolk | ok |  | primary |
 | 720-9 | BBC Radio Sussex | ok |  | primary |
 | 720-10 | BBC Radio York | ok |  | primary |
+| 720-11 | BBC Radio Three Counties | ok |  | primary |
 | 721-1 | BBC Radio Cornwall | ok |  | primary |
 | 721-2 | BBC Radio Cumbria | ok |  | primary |
 | 721-3 | BBC Radio Cymru 2 | ok |  | primary |
@@ -55,24 +54,23 @@ Checked 2026-12-16 05:00 UTC from a home server in the UK.
 | 721-5 | BBC Radio Humberside | ok |  | primary |
 | 721-6 | BBC Radio Leicester | ok |  | primary |
 | 721-7 | BBC Radio London | ok |  | primary |
-| 721-8 | BBC Radio Shropshire | ok |  | primary |
 | 721-9 | BBC Radio Wiltshire | ok |  | primary |
+| 722-1 | BBC Radio Cambridgeshire | ok |  | primary |
 | 722-2 | BBC Radio Lincolnshire | ok |  | primary |
 | 722-3 | BBC Radio Merseyside | ok |  | primary |
 | 722-4 | BBC Radio Oxford | ok |  | primary |
+| 722-5 | BBC Radio Solent | ok |  | primary |
 | 722-6 | BBC Radio Somerset | ok |  | primary |
 | 722-7 | BBC Radio Surrey | ok |  | primary |
 | 722-8 | BBC Radio Tees | ok |  | primary |
 | 722-9 | BBC Radio WM | ok |  | primary |
 | 724 | Capital | ok |  | primary |
-| 726 | BBC Radio Stoke | ok |  | primary |
 | 728 | Heart Radio | ok |  | primary |
 | 731 | Classic FM | ok |  | primary |
 | 732 | LBC | ok |  | primary |
 | 732 | Trans World Radio | ok |  | primary |
 | 733 | Trans World Radio | ok |  | primary |
 | 734-1 | BBC Essex | ok |  | primary |
-| 734-2 | BBC Radio Northampton | ok |  | primary |
 | 734-3 | BBC Radio Sheffield | ok |  | primary |
 | 735-1 | BBC Radio Gloucestershire | ok |  | primary |
 | 735-2 | BBC Radio Derby | ok |  | primary |
@@ -120,15 +118,17 @@ Checked 2026-12-16 05:00 UTC from a home server in the UK.
 | 235 | Al Jazeera English | broken | URLError: <urlopen error [Errno -2] Name does not resolve> | primary |
 | 237 | TalkTV | broken | URLError: <urlopen error [Errno -5] Name has no usable address> | primary |
 | 272 | Asharq News (Arabic) | broken | URLError: <urlopen error [Errno -2] Name does not resolve> | primary |
-| 706 | BBC Radio 5 Sports Extra | broken | variant HTTP 403 | primary |
+| 701 | BBC Radio 1Xtra | broken | HTTP 500 | primary |
+| 704 | BBC Radio 4 | broken | HTTP 500 | primary |
+| 706 | BBC Radio 5 Sports Extra | broken | HTTP 500 | primary |
 | 716 | Greatest Hits Radio (Bath and South West) | broken | URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)> | primary |
-| 719-2 | BBC Radio Jersey | broken | HTTP 500 | primary |
-| 719-9 | BBC Radio Norfolk | broken | HTTP 500 | primary |
-| 719-12 | BBC Radio Wales | broken | HTTP 500 | primary |
-| 720-11 | BBC Radio Three Counties | broken | HTTP 500 | primary |
-| 722-1 | BBC Radio Cambridgeshire | broken | HTTP 500 | primary |
-| 722-5 | BBC Radio Solent | broken | HTTP 500 | primary |
-| 744 | CBeebies Radio | broken | HTTP 500 | primary |
+| 720-1 | BBC Radio Hereford and Worcester | broken | HTTP 500 | primary |
+| 720-4 | BBC Radio Foyle | broken | HTTP 500 | primary |
+| 720-6 | BBC Radio nan Gàidheal (Gaelic) | broken | HTTP 500 | primary |
+| 721-8 | BBC Radio Shropshire | broken | HTTP 500 | primary |
+| 726 | BBC Radio Stoke | broken | HTTP 500 | primary |
+| 734-2 | BBC Radio Northampton | broken | HTTP 500 | primary |
+| 744 | CBeebies Radio | broken | variant HTTP 410 | primary |
 | 750 | talkRADIO | broken | HTTP 404 | primary |
 | 751 | Virgin Radio | broken | HTTP 404 | primary |
 | 752 | Times Radio | broken | HTTP 404 | primary |
